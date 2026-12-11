@@ -1,52 +1,31 @@
-# Data Science Tool Project
+# Data Science Tools Notebook
+**Python · Jupyter · Foundational exercise**
 
-## Overview
+An introductory notebook documenting common data-science languages, libraries, and tools, followed by simple arithmetic and a minutes-to-hours conversion.
 
-This project provides an introduction to essential tools, languages, and libraries used in data science. Developed as a Jupyter Notebook for the "Introduction to Data Science" Coursera course, it serves as a hands-on exploration for beginners who want to familiarize themselves with the foundational elements of data science.
+[Open the notebook](datascience.ipynb)
 
-## Contents
+## What's inside
 
-- **Popular Data Science Languages:**
-  - Python
-  - R
-  - SQL
-  - Java
-  - C++
+- Markdown headings, lists, and a tools table.
+- An overview of Python, R, SQL, and other languages.
+- Short executable examples for addition, subtraction, multiplication, and unit conversion.
 
-- **Key Data Science Libraries:**
-  - NumPy
-  - ggplot2
-  - Pandas
-  - Seaborn
-  - Matplotlib
+The listed libraries are topics of the exercise; the code cells themselves use only Python's standard features.
 
-- **Popular Data Science Tools:**
-  - Jupyter Notebook
-  - Apache Hadoop
-  - Apache Spark
+## Run
 
-- **Practical Examples:**
-  - Basic arithmetic operations in Python (addition, subtraction, multiplication)
-  - Unit conversion (minutes to hours)
-  - Use of tables and markdown formatting in Jupyter
+Open `datascience.ipynb` in JupyterLab or a compatible notebook editor, select a Python kernel, and run the cells in order.
 
-## Objectives
+For a local Jupyter environment:
 
-- Learn the basics of JupyterLite and Jupyter Notebook environments.
-- Identify widely used programming languages and libraries in data science.
-- Explore key open-source tools supporting modern data workflows.
-- Practice implementing simple programming tasks and presenting data in a notebook format.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install jupyterlab
+jupyter lab datascience.ipynb
+```
 
-## Getting Started
+The four code cells produce `15`, `4`, `17`, and `Total number of hours is: 1.0`. The saved kernel metadata names Python (Pyodide); choose your local Python kernel when opening it outside JupyterLite.
 
-1. Clone or download this repository.
-2. Open the included Jupyter Notebook (`.ipynb` file) in JupyterLite, Jupyter Notebook, or JupyterLab.
-3. Follow along with the examples and try editing or expanding on them for deeper learning.
-
-## Author
-
-Ethan Chang
-
----
-
-**This project was created as part of the Introduction to Data Science course on Coursera.**
+This is an early learning artifact, not an end-to-end data analysis or machine-learning project.
